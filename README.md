@@ -162,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0078-subsets](https://github.com/Shivapal460/leetcode_problem/tree/master/0078-subsets) |
 | [0190-reverse-bits](https://github.com/Shivapal460/leetcode_problem/tree/master/0190-reverse-bits) |
+| [2220-minimum-bit-flips-to-convert-number](https://github.com/Shivapal460/leetcode_problem/tree/master/2220-minimum-bit-flips-to-convert-number) |
 ## Binary Search
 |  |
 | ------- |

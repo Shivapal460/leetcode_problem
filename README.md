@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0162-find-peak-element](https://github.com/Shivapal460/leetcode_problem/tree/master/0162-find-peak-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Shivapal460/leetcode_problem/tree/master/0215-kth-largest-element-in-an-array) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Shivapal460/leetcode_problem/tree/master/0240-search-a-2d-matrix-ii) |
+| [0260-single-number-iii](https://github.com/Shivapal460/leetcode_problem/tree/master/0260-single-number-iii) |
 | [0347-top-k-frequent-elements](https://github.com/Shivapal460/leetcode_problem/tree/master/0347-top-k-frequent-elements) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Shivapal460/leetcode_problem/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Shivapal460/leetcode_problem/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -164,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/Shivapal460/leetcode_problem/tree/master/0078-subsets) |
 | [0137-single-number-ii](https://github.com/Shivapal460/leetcode_problem/tree/master/0137-single-number-ii) |
 | [0190-reverse-bits](https://github.com/Shivapal460/leetcode_problem/tree/master/0190-reverse-bits) |
+| [0260-single-number-iii](https://github.com/Shivapal460/leetcode_problem/tree/master/0260-single-number-iii) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/Shivapal460/leetcode_problem/tree/master/2220-minimum-bit-flips-to-convert-number) |
 ## Binary Search
 |  |
